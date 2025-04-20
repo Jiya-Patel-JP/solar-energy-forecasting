@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+merged.csv
+features.csv
+best_model.pkl
+feature_cols.pkl
+Plant_2_Generation_Data.csv
+Plant_2_Weather_Sensor_Data.csv
+.ipynb_checkpoints/
